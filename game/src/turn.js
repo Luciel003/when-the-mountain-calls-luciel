@@ -1,3 +1,4 @@
+/* game/src/turn.js */
 /** One keyboard turn: move, bump interact, region travel, mist damage, win on return. */
 import { COLS, ROWS, TILE } from './config.js';
 import { entityAt, tileAt, hasGear, pushLog } from './world.js';

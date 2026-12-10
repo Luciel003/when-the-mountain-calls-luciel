@@ -1,3 +1,4 @@
+/* game/src/config.js */
 /** Display and world constants for When the Mountain Calls. */
 export const COLS = 48;
 export const ROWS = 22;

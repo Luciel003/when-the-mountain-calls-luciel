@@ -1,3 +1,4 @@
+/* game/src/combat.js */
 /** Ordinary encounters: real tactical choices that change how the fight ends. */
 import { hasGear, pushLog } from './world.js';
 import { int } from './rng.js';

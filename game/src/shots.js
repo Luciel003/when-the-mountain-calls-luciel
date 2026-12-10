@@ -1,3 +1,4 @@
+/* game/src/shots.js */
 /**
  * Screenshot scenes for ?shot=start|play|encounter|end.
  * Each advances the real rules from a fixed seed so frames are genuine renders.

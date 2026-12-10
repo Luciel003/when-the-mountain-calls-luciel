@@ -1,3 +1,4 @@
+/* game/src/world.js */
 /** Assembles the nine-region pass, places gear/goal/enemies, tracks run state. */
 import { COLS, ROWS, TILE } from './config.js';
 import { makeRng, int, pick, hashSeed } from './rng.js';

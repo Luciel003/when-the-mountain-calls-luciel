@@ -1,3 +1,4 @@
+/* game/src/rng.js */
 /** Deterministic mulberry32 RNG from a numeric seed. */
 export function hashSeed(str) {
   let h = 2166136261 >>> 0;

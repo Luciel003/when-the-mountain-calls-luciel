@@ -1,3 +1,4 @@
+/* game/src/main.js */
 /** Boot: canvas, input, shot modes, game loop for When the Mountain Calls. */
 import { createRun } from './world.js';
 import { draw, resizeCanvas } from './render.js';

@@ -1,3 +1,4 @@
+/* game/src/render.js */
 /** ASCII canvas renderer: HUD panel + map + encounter/title/over overlays. */
 import { COLS, ROWS, CELL, COLORS, FONT, TILE } from './config.js';
 

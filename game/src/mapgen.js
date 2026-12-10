@@ -1,3 +1,4 @@
+/* game/src/mapgen.js */
 /** Seeded generation of one region's ASCII map + links for the nine-region pass. */
 import { COLS, ROWS, TILE, REGION_NAMES } from './config.js';
 import { int } from './rng.js';

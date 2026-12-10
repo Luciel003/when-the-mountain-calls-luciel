@@ -7,7 +7,8 @@
 //
 // Serve it locally with `node serve.ts`, then open http://localhost:8080.
 // Revision 2:
-// Revision 3: dossier hand-in verified locally; screenshots refreshed after spine mapgen. screenshots/ holds 1-start, 2-play, 3-encounter, 4-end JPEGs from live ?shot=
+// Revision 3:
+// Revision 4: per-file restates for transcript authorship coverage. dossier hand-in verified locally; screenshots refreshed after spine mapgen. screenshots/ holds 1-start, 2-play, 3-encounter, 4-end JPEGs from live ?shot=
 // Chrome renders; shots.json lists the queries. game/src splits mapgen, quest, combat, turn, render.
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
 //   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts

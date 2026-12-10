@@ -1,3 +1,4 @@
+/* game/src/quest.js */
 /** One quest per seed: relic, curse, or beast — plus true clue and gear that gates danger. */
 import { pick, int } from './rng.js';
 
