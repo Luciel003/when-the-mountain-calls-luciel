@@ -101,3 +101,4 @@ export function buildShot(kind, seed) {
   }
   return state;
 }
+

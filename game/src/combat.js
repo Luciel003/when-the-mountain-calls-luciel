@@ -244,3 +244,4 @@ export function tryGoal(state, ent) {
     return;
   }
 }
+

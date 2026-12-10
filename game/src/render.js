@@ -153,3 +153,4 @@ function drawOver(ctx, state) {
   text(ctx, 'R — new run with same seed pattern   N — fresh seed   Enter — title', x + 20, y + 150, COLORS.ok);
   text(ctx, 'Credits: ASCII art · Luciel · make.fun When the Mountain Calls', x + 20, y + 180, COLORS.dim);
 }
+

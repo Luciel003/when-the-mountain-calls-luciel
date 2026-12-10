@@ -51,3 +51,4 @@ frame();
 
 // Expose for headless screenshot scripts
 window.__MTC__ = { getState: () => state, setState: (s) => { state = s; frame(); }, frame, buildShot };
+

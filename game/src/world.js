@@ -133,3 +133,4 @@ export function pushLog(state, line) {
   if (state.log.length > 8) state.log.length = 8;
   state.message = line;
 }
+

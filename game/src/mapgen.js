@@ -94,3 +94,4 @@ export function walkable(tile) {
     || tile === TILE.STAIR_UP || tile === TILE.STAIR_DOWN || tile === TILE.ALTAR
     || tile === TILE.CAMP || tile === TILE.BONES;
 }
+

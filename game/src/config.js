@@ -27,3 +27,4 @@ export const REGION_NAMES = [
   'Mist Bowl', 'Ridge Spine', 'Ice Notch', 'Summit Gate', 'Crown Cairn',
 ];
 export const TILE = { WALL: '#', FLOOR: '.', DOOR: '+', MIST: '~', STAIR_UP: '<', STAIR_DOWN: '>', ALTAR: '^', BONES: '%', CAMP: '=' };
+

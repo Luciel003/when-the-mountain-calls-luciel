@@ -64,3 +64,4 @@ export function makeQuest(rng) {
     falseClues: [], // only the true clue is shown; no red herrings needed by brief
   };
 }
+

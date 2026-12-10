@@ -28,3 +28,4 @@ export function pick(rng, arr) {
 export function int(rng, lo, hi) {
   return lo + Math.floor(rng() * (hi - lo + 1));
 }
+
